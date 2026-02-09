@@ -1,4 +1,4 @@
-# 📝 Node.js Express To-Do API
+# 📝 Node.js Express Task Management API
 
 A simple CRUD API built with **Node.js** and **Express** for managing to-do tasks.  
 Tasks are stored in a local `data.json` file.
